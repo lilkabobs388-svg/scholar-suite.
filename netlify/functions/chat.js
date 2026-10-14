@@ -12,7 +12,7 @@ export const handler = async function (event) {
     const maxTokens = Math.min(Math.max(requested, 256), 2000);
 
     const groqBody = {
-      model: "llama-3.3-70b-versatile",
+      model: "openai/gpt-oss-120b",
       max_tokens: maxTokens,
       messages: [
         ...(body.system ? [{ role: "system", content: body.system }] : []),
